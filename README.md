@@ -1,0 +1,1 @@
+# image-typo-detector-demo
