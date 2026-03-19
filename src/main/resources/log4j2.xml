@@ -1,0 +1,24 @@
+<Configuration status="WARN">
+    <Appenders>
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger - %msg%n"/>
+        </Console>
+    </Appenders>
+
+    <!-- 控制全局日志级别为 INFO -->
+    <Loggers>
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+        </Root>
+
+        <!-- 设置 org.apache.http.wire 的日志级别为 WARN -->
+        <Logger name="org.apache.http.wire" level="warn" additivity="false">
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+        <!-- 你可以根据需要设置其他包的日志级别 -->
+        <Logger name="com.example.yourpackage" level="debug" additivity="false">
+            <AppenderRef ref="Console"/>
+        </Logger>
+    </Loggers>
+</Configuration>
