@@ -1,27 +1,16 @@
 # 图片错别字检测纠正 image typo detector demo
-本项目提供 baseline 方案，使用自研 OCR 和阿里文本纠错技术。
+本项目提供 baseline 方案，使用 OCR 和阿里文本纠错技术。
 
 ## 前置条件
 
-本 Demo 项目依赖阿里文本纠错，如果想跑通需要阿里的 AK/SK，可以通过以下三种途径获取：
-
-1. 找 @李全恩
-2. 自己找公司运维值班伙伴申请
-3. 个人去申请一个阿里账号（50 万字符的免费额度）
+本 Demo 项目依赖阿里文本纠错，如果想跑通需要阿里的 AK/SK
 
 ## 操作步骤
 
 1. 克隆该项目：
-   ```git clone git@git.baijia.com:chudongfeng/image-typo-detector-java-demo.git```
+   ```git clone https://github.com/changwhao123-jpg/image-typo-detector-demo.git```
 
-2. 创建自己的参赛项目：
-   ```修改pom文件里的<artifactId>和<name>标签，保证唯一性```
-
-3. 通知@李全恩，告知你们的队名和项目的 Git 地址。
-
-4. 参赛git项目可见行级别设置为public
-
-5. 主要实现 com.cwh.ai.Core.core方法。
+2. 主要实现 com.cwh.ai.Core.core方法。
 
 
 
